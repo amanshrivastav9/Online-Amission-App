@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".FillAdmissionFormActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Heading: Admission Form -->
+        <TextView
+            android:id="@+id/admissionFormHeading"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Admission Form"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Academic Year -->
+        <TextView
+            android:id="@+id/academicYearLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Academic Year:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/admissionFormHeading"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/academicYearInput"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/academicYearInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Select Academic Year"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            app:layout_constraintTop_toBottomOf="@id/admissionFormHeading"
+            app:layout_constraintStart_toEndOf="@id/academicYearLabel"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Kindly Admit Year -->
+        <TextView
+            android:id="@+id/admitYearLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Kindly Admit Year:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/academicYearInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/admitYearRadioGroup"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <RadioGroup
+            android:id="@+id/admitYearRadioGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/academicYearInput"
+            app:layout_constraintStart_toEndOf="@id/admitYearLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/fyRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FY" />
+
+            <RadioButton
+                android:id="@+id/syRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SY" />
+
+            <RadioButton
+                android:id="@+id/tyRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TY" />
+        </RadioGroup>
+
+        <!-- Class -->
+        <TextView
+            android:id="@+id/classLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Class:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/admitYearRadioGroup"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/classRadioGroup"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <RadioGroup
+            android:id="@+id/classRadioGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/admitYearRadioGroup"
+            app:layout_constraintStart_toEndOf="@id/classLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/bcaRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BCA" />
+
+            <RadioButton
+                android:id="@+id/bcsRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BCS" />
+
+            <RadioButton
+                android:id="@+id/bcomRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="B.COM" />
+
+            <RadioButton
+                android:id="@+id/btechRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BTECH" />
+        </RadioGroup>
+
+        <!-- NEW COURSE FEE SECTION -->
+        <TextView
+            android:id="@+id/feeSectionLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Course Fee Details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/classRadioGroup"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/courseFeeText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Total Course Fee: ₹0"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/feeSectionLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/installment1Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="1st Installment (50%): ₹0 - Due on admission"
+            android:textSize="14sp"
+            app:layout_constraintTop_toBottomOf="@id/courseFeeText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/installment2Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="2nd Installment (50%): ₹0 - Due after 3 months"
+            android:textSize="14sp"
+            app:layout_constraintTop_toBottomOf="@id/installment1Text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Subheading: Student Details -->
+        <TextView
+            android:id="@+id/studentDetailsHeading"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Student Details"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/installment2Text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Full Name -->
+        <TextView
+            android:id="@+id/fullNameLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Full Name as per Marksheet:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/studentDetailsHeading"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/fullNameInput"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/fullNameInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Enter Full Name"
+            app:layout_constraintTop_toBottomOf="@id/studentDetailsHeading"
+            app:layout_constraintStart_toEndOf="@id/fullNameLabel"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- [All remaining existing fields stay exactly the same] -->
+        <!-- Father Name -->
+        <TextView
+            android:id="@+id/fatherNameLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Father's Name:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/fullNameInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/fatherNameInput"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/fatherNameInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Enter Father's Name"
+            app:layout_constraintTop_toBottomOf="@id/fullNameInput"
+            app:layout_constraintStart_toEndOf="@id/fatherNameLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Mother Name -->
+        <TextView
+            android:id="@+id/motherNameLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Mother's Name:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/fatherNameInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/motherNameInput"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/motherNameInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Enter Mother's Name"
+            app:layout_constraintTop_toBottomOf="@id/fatherNameInput"
+            app:layout_constraintStart_toEndOf="@id/motherNameLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- DOB -->
+        <TextView
+            android:id="@+id/dobLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Date of Birth:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/motherNameInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/dobInput"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/dobInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Select Date of Birth"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            app:layout_constraintTop_toBottomOf="@id/motherNameInput"
+            app:layout_constraintStart_toEndOf="@id/dobLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Phone Number -->
+        <TextView
+            android:id="@+id/phoneLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Phone Number:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/dobInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/phoneInput"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/phoneInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Enter Phone Number"
+            android:inputType="phone"
+            app:layout_constraintTop_toBottomOf="@id/dobInput"
+            app:layout_constraintStart_toEndOf="@id/phoneLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/emailLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Email:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/phoneInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/emailInput"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/emailInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Enter Email"
+            android:inputType="textEmailAddress"
+            app:layout_constraintTop_toBottomOf="@id/phoneInput"
+            app:layout_constraintStart_toEndOf="@id/emailLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Gender -->
+        <TextView
+            android:id="@+id/genderLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Gender:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/emailInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/genderRadioGroup"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <RadioGroup
+            android:id="@+id/genderRadioGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/emailInput"
+            app:layout_constraintStart_toEndOf="@id/genderLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/maleRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Male" />
+
+            <RadioButton
+                android:id="@+id/femaleRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Female" />
+
+            <RadioButton
+                android:id="@+id/otherRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Other" />
+        </RadioGroup>
+
+        <!-- Cast -->
+        <TextView
+            android:id="@+id/castLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Cast:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/genderRadioGroup"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/castInput"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/castInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Enter Cast"
+            app:layout_constraintTop_toBottomOf="@id/genderRadioGroup"
+            app:layout_constraintStart_toEndOf="@id/castLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Category -->
+        <TextView
+            android:id="@+id/categoryLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Category:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/castInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/categorySpinner"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <Spinner
+            android:id="@+id/categorySpinner"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/castInput"
+            app:layout_constraintStart_toEndOf="@id/categoryLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Mother Tongue -->
+        <TextView
+            android:id="@+id/motherTongueLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Mother Tongue:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/categorySpinner"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/motherTongueInput"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/motherTongueInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Enter Mother Tongue"
+            app:layout_constraintTop_toBottomOf="@id/categorySpinner"
+            app:layout_constraintStart_toEndOf="@id/motherTongueLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Address -->
+        <TextView
+            android:id="@+id/addressLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Address:"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/motherTongueInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/addressLine1Input"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <EditText
+            android:id="@+id/addressLine1Input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Address Line 1"
+            app:layout_constraintTop_toBottomOf="@id/motherTongueInput"
+            app:layout_constraintStart_toEndOf="@id/addressLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/addressLine2Input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Address Line 2"
+            app:layout_constraintTop_toBottomOf="@id/addressLine1Input"
+            app:layout_constraintStart_toStartOf="@id/addressLine1Input"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/stateInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="State"
+            app:layout_constraintTop_toBottomOf="@id/addressLine2Input"
+            app:layout_constraintStart_toStartOf="@id/addressLine1Input"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/districtInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="District"
+            app:layout_constraintTop_toBottomOf="@id/stateInput"
+            app:layout_constraintStart_toStartOf="@id/addressLine1Input"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/talukaInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Taluka"
+            app:layout_constraintTop_toBottomOf="@id/districtInput"
+            app:layout_constraintStart_toStartOf="@id/addressLine1Input"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/pincodeInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Pincode"
+            android:inputType="number"
+            app:layout_constraintTop_toBottomOf="@id/talukaInput"
+            app:layout_constraintStart_toStartOf="@id/addressLine1Input"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Scholarship -->
+        <TextView
+            android:id="@+id/scholarshipLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Do you have any scholarship?"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/pincodeInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/scholarshipRadioGroup"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp" />
+
+        <RadioGroup
+            android:id="@+id/scholarshipRadioGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/pincodeInput"
+            app:layout_constraintStart_toEndOf="@id/scholarshipLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/yesRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Yes" />
+
+            <RadioButton
+                android:id="@+id/noRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No" />
+        </RadioGroup>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:backgroundTint="@color/blue"
+            android:textColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/scholarshipRadioGroup"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

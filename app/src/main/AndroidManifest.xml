@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OnlineAdmission"
+        tools:targetApi="31">
+        <activity
+            android:name=".CoursesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminUsersListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".receipt_card_background"
+            android:exported="false" />
+        <activity
+            android:name=".FormReceiptActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StudentDetailsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MessageActivity"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".UserMessageActivity" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".AdminMessageActivity" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".DialogStudentDetailsActivity" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".GenerateIdActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReceiptActivity"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".ui.login.ReceiptActivity" -->
+        <!-- android:exported="false" -->
+        <!-- android:label="@string/title_activity_receipt" /> -->
+        <activity android:name=".UploadDocumentsActivity" />
+        <activity
+            android:name=".FeeDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StudentDashboardActivity"
+            android:exported="true" /> <!-- <activity -->
+        <!-- android:name=".Payment" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".PaymentHistoryAdapter" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".PaymentSectionActivity" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".CourseSelectionSectionActivity" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".DocumentUploadSectionActivity" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".parents_details_section" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".academic_details_section" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".personal_details_section" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".FillAdmissionFormActivity"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".activity_contact_admin" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".ContactAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManageApplicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminLoginActivity"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".BnmActivity" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".ui.login.AdminActivity" -->
+        <!-- android:exported="false" -->
+        <!-- android:label="@string/title_activity_admin" /> -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".RegistrationActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

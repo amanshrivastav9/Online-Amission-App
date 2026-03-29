@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "672813513335",
+    "project_id": "onlineaap-2e25e",
+    "storage_bucket": "onlineaap-2e25e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:672813513335:android:4e85fdfd8426372cace472",
+        "android_client_info": {
+          "package_name": "com.example.onlineadmission"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd8rg1KrmoJnWebgMmpQ-MZ_UNNEqvjM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

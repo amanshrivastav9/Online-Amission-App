@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+<!--    <color name="white">#FFFFFFFF</color>-->
+    <color name="primary_color">#6200EE</color>
+    <color name="secondary_color">#03DAC6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="blue">#0E35B1</color>
+    <color name="green">#23DC0C</color>
+    <color name="red">#C80303</color>
+    <color name="orange">#D53B0A</color>
+    <color name="fee_card_background">#F5F5F5</color>
+    <color name="fee_card_text">#333333</color>
+<!--    <color name="blue">#2196F3</color>-->
+    <color name="light_gray">#EEEEEE</color>
+<!--    <color name="gray">#9E9E9E</color>-->
+<!--    <color name="gray.xml">#808080</color>-->
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="md_blue_500">#2196F3</color>
+    <color name="md_red_500">#F44336</color>
+    <color name="md_green_500">#4CAF50</color>
+    <!-- etc. -->
+    <color name="transparent_black_20">#33000000</color>
+    <color name="transparent_white_50">#80FFFFFF</color>
+
+
+
+
+
+    <color name="primaryColor">#3F51B5</color>
+    <color name="primaryDarkColor">#303F9F</color>
+    <color name="primaryLightColor">#C5CAE9</color>
+
+    <!-- Accent Color -->
+    <color name="accentColor">#FF4081</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Divider Color -->
+    <color name="dividerColor">#1F000000</color>
+
+    <!-- Status Colors -->
+    <color name="successColor">#4CAF50</color>
+    <color name="warningColor">#FFC107</color>
+    <color name="errorColor">#F44336</color>
+
+    <!-- Card Colors -->
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="cardElevation">#08000000</color>
+
+    <!-- Button Colors -->
+    <color name="buttonNormal">#3F51B5</color>
+    <color name="buttonPressed">#303F9F</color>
+    <color name="buttonDisabled">#9E9E9E</color>
+
+    <!-- Custom Colors for Specific Components -->
+    <color name="titleTextColor">#3F51B5</color>
+    <color name="subtitleTextColor">#757575</color>
+    <color name="borderColor">#BDBDBD</color>
+
+    <!-- State Colors -->
+    <color name="selectedItemBackground">#E8EAF6</color>
+    <color name="rippleColor">#1F3F51B5</color>
+
+
+
+
+    <!-- Course card background colors -->
+    <color name="purple_200">#FFBB86FC</color>  <!-- BCA card -->
+    <color name="teal_200">#FF03DAC5</color>    <!-- BSc card -->
+
+</resources>

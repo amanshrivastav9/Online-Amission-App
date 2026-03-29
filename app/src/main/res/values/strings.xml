@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">OnlineAdmission</string>
+    <string name="title_activity_admin">AdminActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string-array name="categories_array">
+        <item>General</item>
+        <item>ST</item>
+        <item>SC</item>
+        <item>OBC</item>
+    </string-array>
+
+    <string-array name="exam_types_array">
+        <item>12th H.S.C Commerce</item>
+        <item>12th H.S.C Science</item>
+        <item>12th H.S.C Arts</item>
+        <item>BCA I</item>
+        <item>BCS I</item>
+        <item>BCA II</item>
+        <item>BCS II</item>
+        <item>Diploma</item>
+    </string-array>
+
+    <string-array name="occupation_array">
+        <item>Service</item>
+        <item>Business</item>
+        <item>Profession</item>
+    </string-array>
+    <string name="title_activity_receipt">ReceiptActivity</string>
+
+</resources>
